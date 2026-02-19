@@ -6,7 +6,7 @@ This repository contains homework assignments (HW1–HWX) for the course on stoc
 Each folder corresponds to one homework and contains:
 
 * Python implementation
-* Simulation outputs on py files (plots)
+* Simulation outputs on .py files (plots)
 * PDF report with theoretical explanation and results
 
 ---
