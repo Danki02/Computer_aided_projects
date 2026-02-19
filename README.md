@@ -1,7 +1,7 @@
 
 # Stochastic Modeling & Network Dynamics
 
-This repository contains homework assignments (HW1–HWX) for the course on stochastic processes, epidemic modeling, and random graphs.
+This repository contains homework assignments (HW1–HW2-HW3) for the course on stochastic processes, epidemic modeling, and random graphs.
 
 Each folder corresponds to one homework and contains:
 
